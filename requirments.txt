@@ -1,0 +1,6 @@
+discord
+discord.ext
+sqlite3
+atexit
+os
+dotenv
